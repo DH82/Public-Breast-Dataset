@@ -33,7 +33,7 @@
          publisher = {Nature Publishing Group},
          doi       = {10.1038/sdata.2017.177}
         }
-      ```
+        ```
 
 ### 1.2. CDD-CESM
 - **URL:** https://www.cancerimagingarchive.net/collection/cdd-cesm/
@@ -365,9 +365,7 @@
 - **Country:** China
 - **References:**
     - **Dataset:**  
-        ```
-        
-        ```
+        None (to be added)
     - **Related Paper:**  
         ```
         @article{zhao2023breastdm,
@@ -380,7 +378,6 @@
          publisher = {Elsevier},
          doi       = {10.1016/j.compbiomed.2023.107255}
         }
-
         ```
 
 ### 2.3. Breast-MRI-NACT-Pilot
@@ -526,7 +523,6 @@
          year      = {2025},
          doi       = {10.1038/s41597-025-04707-4}
         }
-
         ```
 
 ### 2.8. OEDLIA
