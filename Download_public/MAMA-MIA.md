@@ -1,0 +1,20 @@
+# MAMA-MIA
+- Github : https://github.com/LidiaGarrucho/MAMA-MIA
+- File : https://www.synapse.org/Synapse:syn60868042/files/
+
+### Download
+```
+import synapseclient
+import os
+import synapseutils
+
+# Initialize and log in
+syn = synapseclient.Synapse()
+syn.login(authToken="eyJ0eXAiOiJKV1QiLCJraWQiOiJXN05OOldMSlQ6SjVSSzpMN1RMOlQ3TDc6M1ZYNjpKRU9VOjY0NFI6VTNJWDo1S1oyOjdaQ0s6RlBUSCIsImFsZyI6IlJTMjU2In0.eyJhY2Nlc3MiOnsic2NvcGUiOlsidmlldyIsImRvd25sb2FkIiwibW9kaWZ5Il0sIm9pZGNfY2xhaW1zIjp7fX0sInRva2VuX3R5cGUiOiJQRVJTT05BTF9BQ0NFU1NfVE9LRU4iLCJpc3MiOiJodHRwczovL3JlcG8tcHJvZC5wcm9kLnNhZ2ViYXNlLm9yZy9hdXRoL3YxIiwiYXVkIjoiMCIsIm5iZiI6MTczOTMxNjg2NiwiaWF0IjoxNzM5MzE2ODY2LCJqdGkiOiIxNjM2MSIsInN1YiI6IjM1MzA4MDQifQ.g-4Cd66Ot3V8AlbOstfhluwNeeSZ98qP6sztOZ4M6tECzV0THajTlyULq7m8TYFeZiJ2VE2D99QUgd-koQCGBKZbAnnyxTehvQkpO1kQLN4YDR12z6bOyxGObVwHrXyUS9rTq0JrXSOVJ1flBXQZyi_lvkdqroeauxltmpRZxpD298tKEQEdQfDLjiAM4PIvc8PNXEXWyA7KDCn3Pb63DeGO0nwjxvi3x9Rs2WMZPwekmOhukrj4C7uweVKNXftmjlyfIfqPx-RfzzT0Sctz2aWCXX77O6-ea_fOISVIJGUV8M01a0HqQ0cIvhkkWWCNsZUQO0YzeitlXd4-R2zXvQ") 
+
+download_dir = "/data/nas/MAMA-MIA/"
+os.makedirs(download_dir, exist_ok=True)
+
+Files = synapseutils.syncFromSynapse(syn, 'syn60868042',path=download_dir)
+```
+- Python 실행 하면 다운 받아짐.
